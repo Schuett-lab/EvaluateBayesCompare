@@ -1,0 +1,14 @@
+{
+    "layernorm_2_12": 12,
+    "layernorm_4_22": 23,
+    "layernorm_6_32": 34,
+    "layernorm_8_42": 45,
+    "layernorm_10_52": 56,
+    "layernorm_12_62": 67,
+    "layernorm_14_72": 78,
+    "layernorm_16_82": 89,
+    "layernorm_18_92": 100,
+    "layernorm_20_102": 111,
+    "layernorm_22_112": 122,
+    "layernorm_24_122": 133
+}

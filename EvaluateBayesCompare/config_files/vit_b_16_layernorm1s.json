@@ -1,0 +1,14 @@
+{
+    "layernorm_1_8": 8,
+    "layernorm_3_18": 19,
+    "layernorm_5_28": 30,
+    "layernorm_7_38": 41,
+    "layernorm_9_48": 52,
+    "layernorm_11_58": 63,
+    "layernorm_13_68": 74,
+    "layernorm_15_78": 85,
+    "layernorm_17_88": 96,
+    "layernorm_19_98": 107,
+    "layernorm_21_108": 118,
+    "layernorm_23_118": 129
+}
